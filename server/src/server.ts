@@ -1,7 +1,7 @@
 import app from './app';
-import { connectDB } from './config/db';
-import { env } from './config/env';
-import { logger } from './utils/logger';
+import { connectDB } from './core/config/db';
+import { env } from './core/config/env';
+import { logger } from './core/utils/logger';
 
 async function start() {
   await connectDB();

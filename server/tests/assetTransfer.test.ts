@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import request from 'supertest';
 import app from '../src/app';
-import { Employee } from '../src/models/Employee.model';
-import { generateSequentialId } from '../src/services/id.service';
+import { Employee } from '../src/modules/employee/Employee.model';
+import { generateSequentialId } from '../src/core/services/id.service';
 import { seedTestFixtures } from './helpers';
 
 describe('Asset Transfers', () => {

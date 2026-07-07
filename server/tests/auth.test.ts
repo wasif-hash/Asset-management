@@ -1,16 +1,16 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import request from 'supertest';
 
-vi.mock('../src/services/email.service', () => ({
+vi.mock('../src/modules/auth/email.service', () => ({
   sendEmail: vi.fn().mockResolvedValue(undefined),
   buildPasswordResetEmail: vi.fn().mockReturnValue({ subject: 'test', html: 'test' }),
 }));
 
 import app from '../src/app';
-import { User } from '../src/models/User.model';
-import { ROLES } from '../src/config/constants';
-import { PasswordResetToken } from '../src/models/PasswordResetToken.model';
-import { generateRawToken, sha256 } from '../src/utils/hash';
+import { User } from '../src/modules/auth/User.model';
+import { ROLES } from '../src/core/config/constants';
+import { PasswordResetToken } from '../src/modules/auth/PasswordResetToken.model';
+import { generateRawToken, sha256 } from '../src/core/utils/hash';
 
 describe('Auth', () => {
   beforeEach(async () => {

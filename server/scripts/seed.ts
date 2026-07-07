@@ -1,21 +1,20 @@
-import { connectDB, disconnectDB } from '../src/config/db';
-import { User } from '../src/models/User.model';
-import { Team } from '../src/models/Team.model';
-import { Vendor } from '../src/models/Vendor.model';
-import { AssetCategory } from '../src/models/AssetCategory.model';
-import { Asset } from '../src/models/Asset.model';
-import { Employee } from '../src/models/Employee.model';
-import { AssetRequest } from '../src/models/AssetRequest.model';
-import { MaintenanceRecord } from '../src/models/MaintenanceRecord.model';
-import { Counter } from '../src/models/Counter.model';
-import { AssetAssignment } from '../src/models/AssetAssignment.model';
-import { AssetTransfer } from '../src/models/AssetTransfer.model';
-import { ROLES, REQUEST_STATUS, MAINTENANCE_STATUS } from '../src/config/constants';
-import { generateAssetId } from '../src/services/asset.service';
-import { generateSequentialId } from '../src/services/id.service';
-import { assignAsset } from '../src/services/assetAssignment.service';
-import { transitionAssetStatus } from '../src/services/assetLifecycle.service';
-import { ASSET_STATUS } from '../src/config/constants';
+import { connectDB, disconnectDB } from '../src/core/config/db';
+import { User } from '../src/modules/auth/User.model';
+import { Team } from '../src/modules/team/Team.model';
+import { Vendor } from '../src/modules/vendor/Vendor.model';
+import { AssetCategory } from '../src/modules/assetCategory/AssetCategory.model';
+import { Asset } from '../src/modules/asset/Asset.model';
+import { Employee } from '../src/modules/employee/Employee.model';
+import { AssetRequest } from '../src/modules/assetRequest/AssetRequest.model';
+import { MaintenanceRecord } from '../src/modules/maintenance/MaintenanceRecord.model';
+import { Counter } from '../src/core/models/Counter.model';
+import { AssetAssignment } from '../src/modules/assetAssignment/AssetAssignment.model';
+import { AssetTransfer } from '../src/modules/assetTransfer/AssetTransfer.model';
+import { ROLES, REQUEST_STATUS, MAINTENANCE_STATUS, ASSET_STATUS } from '../src/core/config/constants';
+import { generateAssetId } from '../src/modules/asset/asset.service';
+import { generateSequentialId } from '../src/core/services/id.service';
+import { assignAsset } from '../src/modules/assetAssignment/assetAssignment.service';
+import { transitionAssetStatus } from '../src/modules/asset/assetLifecycle.service';
 
 async function seed() {
   await connectDB();

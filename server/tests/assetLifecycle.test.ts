@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { assertValidTransition } from '../src/services/assetLifecycle.service';
-import { ASSET_STATUS } from '../src/config/constants';
+import { assertValidTransition } from '../src/modules/asset/assetLifecycle.service';
+import { ASSET_STATUS } from '../src/core/config/constants';
 
 describe('assertValidTransition', () => {
   it('allows AVAILABLE -> ASSIGNED, IN_MAINTENANCE, RETIRED', () => {

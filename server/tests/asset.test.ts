@@ -1,12 +1,12 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import request from 'supertest';
 import app from '../src/app';
-import { User } from '../src/models/User.model';
-import { Team } from '../src/models/Team.model';
-import { Vendor } from '../src/models/Vendor.model';
-import { AssetCategory } from '../src/models/AssetCategory.model';
-import { ROLES } from '../src/config/constants';
-import { signToken } from '../src/utils/jwt';
+import { User } from '../src/modules/auth/User.model';
+import { Team } from '../src/modules/team/Team.model';
+import { Vendor } from '../src/modules/vendor/Vendor.model';
+import { AssetCategory } from '../src/modules/assetCategory/AssetCategory.model';
+import { ROLES } from '../src/core/config/constants';
+import { signToken } from '../src/core/utils/jwt';
 
 describe('Assets', () => {
   let superAdminToken: string;

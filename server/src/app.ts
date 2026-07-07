@@ -4,9 +4,9 @@ import helmet from 'helmet';
 import morgan from 'morgan';
 import path from 'path';
 import routes from './routes';
-import { errorHandler } from './middleware/errorHandler.middleware';
-import { notFound } from './middleware/notFound.middleware';
-import { env } from './config/env';
+import { errorHandler } from './core/middleware/errorHandler.middleware';
+import { notFound } from './core/middleware/notFound.middleware';
+import { env } from './core/config/env';
 
 const app = express();
 

@@ -1,16 +1,16 @@
 import { Router } from 'express';
-import authRoutes from './auth.routes';
-import userRoutes from './user.routes';
-import teamRoutes from './team.routes';
-import vendorRoutes from './vendor.routes';
-import assetCategoryRoutes from './assetCategory.routes';
-import assetRoutes from './asset.routes';
-import dashboardRoutes from './dashboard.routes';
-import employeeRoutes from './employee.routes';
-import assetRequestRoutes from './assetRequest.routes';
-import assetAssignmentRoutes from './assetAssignment.routes';
-import assetTransferRoutes from './assetTransfer.routes';
-import maintenanceRoutes from './maintenance.routes';
+import authRoutes from '../modules/auth/auth.routes';
+import userRoutes from '../modules/auth/user.routes';
+import teamRoutes from '../modules/team/team.routes';
+import vendorRoutes from '../modules/vendor/vendor.routes';
+import assetCategoryRoutes from '../modules/assetCategory/assetCategory.routes';
+import assetRoutes from '../modules/asset/asset.routes';
+import dashboardRoutes from '../modules/dashboard/dashboard.routes';
+import employeeRoutes from '../modules/employee/employee.routes';
+import assetRequestRoutes from '../modules/assetRequest/assetRequest.routes';
+import assetAssignmentRoutes from '../modules/assetAssignment/assetAssignment.routes';
+import assetTransferRoutes from '../modules/assetTransfer/assetTransfer.routes';
+import maintenanceRoutes from '../modules/maintenance/maintenance.routes';
 
 const router = Router();
 

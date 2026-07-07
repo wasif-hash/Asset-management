@@ -1,12 +1,12 @@
-import { User } from '../src/models/User.model';
-import { AssetCategory } from '../src/models/AssetCategory.model';
-import { Vendor } from '../src/models/Vendor.model';
-import { Employee } from '../src/models/Employee.model';
-import { Asset } from '../src/models/Asset.model';
-import { ROLES } from '../src/config/constants';
-import { signToken } from '../src/utils/jwt';
-import { generateAssetId } from '../src/services/asset.service';
-import { generateSequentialId } from '../src/services/id.service';
+import { User } from '../src/modules/auth/User.model';
+import { AssetCategory } from '../src/modules/assetCategory/AssetCategory.model';
+import { Vendor } from '../src/modules/vendor/Vendor.model';
+import { Employee } from '../src/modules/employee/Employee.model';
+import { Asset } from '../src/modules/asset/Asset.model';
+import { ROLES } from '../src/core/config/constants';
+import { signToken } from '../src/core/utils/jwt';
+import { generateAssetId } from '../src/modules/asset/asset.service';
+import { generateSequentialId } from '../src/core/services/id.service';
 
 export async function seedTestFixtures() {
   const superAdmin = await User.create({
